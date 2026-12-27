@@ -1,0 +1,41 @@
+{
+  "shape": 1,
+  "version": 2,
+  "monthStarts": [
+    {
+      "year": 1448,
+      "month": 1,
+      "begins": "2026-06-17"
+    },
+    {
+      "year": 1448,
+      "month": 2,
+      "begins": "2026-07-16"
+    },
+    {
+      "year": 1448,
+      "month": 3,
+      "begins": "2026-08-15"
+    },
+    {
+      "year": 1448,
+      "month": 4,
+      "begins": "2026-09-13"
+    },
+    {
+      "year": 1448,
+      "month": 5,
+      "begins": "2026-10-13"
+    },
+    {
+      "year": 1448,
+      "month": 6,
+      "begins": "2026-11-12"
+    },
+    {
+      "year": 1448,
+      "month": 7,
+      "begins": "2026-12-11"
+    }
+  ]
+}
